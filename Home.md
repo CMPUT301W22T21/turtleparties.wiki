@@ -1,7 +1,25 @@
 # Welcome to the turtleparties wiki!
 
+[Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=5825439)
+
 # Members
+
+
 
 # Meeting Minutes
 
+
+
+
 # Project Milestones
+
+## Part 1 - Feb 4th (8%) 
+* [Team formation](https://github.com/CMPUT301W22T21/turtleparties/blob/main/doc/team.txt)
+
+## Part 2 - Feb 14th (8%)
+
+
+## Part 3 - Mar 14th (12%)
+
+
+## Part 4 - Apr 4th (20%)
