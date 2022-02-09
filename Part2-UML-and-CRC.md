@@ -22,7 +22,7 @@ Collaborator: LoginManager, Player, Scorer
 Responsibility: Manage user info, keep track of players scores, keeps track of all players  
 
 Class: Scorer  
-Collaborator: Database, 
+Collaborator: Database,  
 Responsibility: Manage scores, verify placements in rankings  
 
 Class: LocationManager  
