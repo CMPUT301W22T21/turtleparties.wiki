@@ -9,17 +9,17 @@
 ***
 # CRC Representation
 
-Class: Player
-Collaborator: LoginManager, Scorer, CameraManager, LocationManager
+Class: Player  
+Collaborator: LoginManager, Scorer, CameraManager, LocationManager  
 Responsibility: Allow for new qr to be scanned, keep track of statistics, ask for permission to store sensitivate data
 
-Class: LoginManager
-Collaborator: Player, Database
-Responsibility: log in user, retrieve user data, verify login requests
+Class: LoginManager  
+Collaborator: Player, Database  
+Responsibility: log in user, retrieve user data, verify login requests  
 
-Class: Database
-Collaborator: LoginManager, Player, Scorer
-Responsibility: Manage user info, keep track of players scores, keeps track of all players
+Class: Database  
+Collaborator: LoginManager, Player, Scorer  
+Responsibility: Manage user info, keep track of players scores, keeps track of all players  
 
 Class: Scorer
 Collaborator: Database, 
