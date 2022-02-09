@@ -8,7 +8,7 @@
 
 
 # CRC Representation
-`
+``
 Class: Player
 Collaborator: LoginManager, Scorer, CameraManager, LocationManager
 Responsibility: Allow for new qr to be scanned, keep track of statistics, ask for permission to store sensitivate data
@@ -48,4 +48,4 @@ Responsibility:
 Class: 
 Collaborator: 
 Responsibility: 
-`
+``
