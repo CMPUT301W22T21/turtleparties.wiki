@@ -21,33 +21,33 @@ Class: Database
 Collaborator: LoginManager, Player, Scorer  
 Responsibility: Manage user info, keep track of players scores, keeps track of all players  
 
-Class: Scorer
+Class: Scorer  
 Collaborator: Database, 
-Responsibility: Manage scores, verify placements in rankings
+Responsibility: Manage scores, verify placements in rankings  
 
-Class: LocationManager
-Collaborator: Database
-Responsibility: Keep track of location, store location of QR code
+Class: LocationManager  
+Collaborator: Database  
+Responsibility: Keep track of location, store location of QR code  
 
-Class: QRCode
-Collaborator: CameraManager, QrScorer
-Responsibility: Get data from QR code that is scanned, send data to be scored
+Class: QRCode  
+Collaborator: CameraManager, QrScorer  
+Responsibility: Get data from QR code that is scanned, send data to be scored  
 
 Class: CameraManager  
-Collaborator: QRCode, LocationManager
-Responsibility: Take picture if required, scan QR Code
+Collaborator: QRCode, LocationManager  
+Responsibility: Take picture if required, scan QR Code  
 
-Class: QrScorer
-Collaborator: QRCode, Scorer
-Responsibility: Analyze how many points a QR code is worth, send Score to Scorer
+Class: QrScorer  
+Collaborator: QRCode, Scorer  
+Responsibility: Analyze how many points a QR code is worth, send Score to Scorer  
 
-Class: 
-Collaborator: 
-Responsibility: 
+Class:  
+Collaborator:  
+Responsibility:  
 
-Class: 
-Collaborator: 
-Responsibility: 
+Class:  
+Collaborator:  
+Responsibility:  
 
 
 
