@@ -7,6 +7,8 @@
 
 
 # Meeting Minutes
+  * [2022-02-01](https://github.com/CMPUT301W22T21/turtleparties/blob/main/doc/team.txt)
+  * [2022-02-01](https://github.com/CMPUT301W22T21/turtleparties/blob/main/doc/team.txt)
 
 
 
