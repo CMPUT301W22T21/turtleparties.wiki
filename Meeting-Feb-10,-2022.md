@@ -11,7 +11,7 @@
 
 ### Notes
 
-- Hassaan and Samuel completed CRC cards 
+- Hassaan and Samuel completed CRC cards and Product Backlog
 
 - Georgin, Muhammad, Seojin, and Shane worked on Story board and UI interface in figma
 
