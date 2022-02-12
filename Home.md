@@ -8,6 +8,7 @@
 * shjaeger Sam-Jaeger
 * maliakal Gmaliakal
 * seojin3 Seojin3
+* sasmith3 shaneasasmith
 
 
 # Meeting Minutes
