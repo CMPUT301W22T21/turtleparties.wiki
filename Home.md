@@ -14,6 +14,10 @@
 # Meeting Minutes
   * [2022-02-01](https://github.com/CMPUT301W22T21/turtleparties/wiki/Meeting-Feb-1,-2022)
   * [2022-02-08](https://github.com/CMPUT301W22T21/turtleparties/wiki/Meeting-Notes-2022-02-08)
+  * [2022-02-10](https://github.com/CMPUT301W22T21/turtleparties/wiki/Meeting-Feb-10,-2022)
+  * [2022-02-10](https://github.com/CMPUT301W22T21/turtleparties/wiki/Meeting-Feb-11,-2022)
+
+
 
 
 
