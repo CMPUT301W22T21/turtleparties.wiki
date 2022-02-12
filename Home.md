@@ -3,7 +3,11 @@
 [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=5825439)
 
 # Members
-
+* dayyan dayyanm
+* hassaan3 hassaannnn
+* shjaeger Sam-Jaeger
+* maliakal Gmaliakal
+* seojin3 Seojin3
 
 
 # Meeting Minutes
