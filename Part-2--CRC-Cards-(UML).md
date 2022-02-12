@@ -50,7 +50,7 @@ Responsibility: Get data from QR code that is scanned, send data to be scored
 
 Class: QRCodeGenerator  
 Collaborator: Player, Database, LoginManager  
-Responsibility: Login player with QR code, generate QR code for login  
+Responsibility: Login player with QR code, generate QR code for login, generate QR code for profile
 
 Class: CameraManager  
 Collaborator: QRCode, Map  
