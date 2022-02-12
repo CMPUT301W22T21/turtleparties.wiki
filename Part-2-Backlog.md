@@ -8,9 +8,9 @@ Completed by hassaan + sam
 
 **The first step “To do”** holds deliverables that have not been started. 
 
-**The second step “In progress”** contains deliverables that have been assigned to at least one person. At this stage the assignees will develop and test the deliverable. On completion of the deliverable they will create a pull request.
+**The second step “In progress”** contains deliverables in development that have been assigned to at least one person. At this stage the assignees will develop and test the deliverable. On completion of the deliverable they will create a pull request linked with the deliverable issue.
 
-**The third step “In review”** contains deliverables that have been fully developed and tested and are waiting to be reviewed by a member of the group. If the reviewer believes that it has passed the *acceptance criteria then the member will accept the pull request and close the issue card. Otherwise the reviewer will notify the assignees of what needs to be done.
+**The third step “In review”** contains deliverables that have been fully developed and tested and are waiting to be reviewed by a member of the group. If the reviewer believes that it has passed the *acceptance criteria then the member will accept the pull request. Otherwise the reviewer will notify the assignees of what needs to be done.
 
 **The fourth step “Closed”** contains all deliverables that have been developed and passed review.
 
