@@ -5,6 +5,7 @@ Completed by hassaan + sam
 [Project Backlog](https://github.com/CMPUT301W22T21/turtleparties/projects/1)
 
  All deliverables are stored as issues in the Project Backlog. Each deliverable will go through 4 steps as it is developed. 
+
 The first step “To do” holds deliverables that have not been started. 
 
 The second step “In progress” contains deliverables that have been assigned to a person. At this stage assignee’s will develop and test the deliverable. On completion of the deliverable they will open a pull request.
