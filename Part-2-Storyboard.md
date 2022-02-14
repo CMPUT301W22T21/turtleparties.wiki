@@ -7,7 +7,8 @@ Link to the storyboard: https://www.figma.com/file/C4cUvlqoirSsYpQYoJ26Re/Untitl
 
 
 
-Link to PowerPoint presentation explaining above storyboard: https://docs.google.com/presentation/d/1F0ZsLTkk6XnuG9L2UXhxKLdDlCM7gmOj7rylmA4XuNA/edit#slide=id.g114f5b7d5fa_0_172
+Link to PowerPoint presentation explaining above storyboard: 
+[UI Story Board.pdf](https://github.com/CMPUT301W22T21/turtleparties/files/8064180/UI.Story.Board.pdf)
 
 StoryBoard demo:
 [Storyboard explained.zip](https://github.com/CMPUT301W22T21/turtleparties/files/8058040/Storyboard.explained.zip)
