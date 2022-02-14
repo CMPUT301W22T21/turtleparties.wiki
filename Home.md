@@ -28,7 +28,9 @@
   * [Team formation](https://github.com/CMPUT301W22T21/turtleparties/blob/main/doc/team.txt)
 
 * Part 2 - Feb 14th (8%)
-
+  * [CRC Cards (UML)](https://github.com/CMPUT301W22T21/turtleparties/wiki/Part-2--CRC-Cards-(UML))
+  * [Storyboard UI design](https://github.com/CMPUT301W22T21/turtleparties/wiki/Part-2-Storyboard)
+  *[Project Backlog](https://github.com/CMPUT301W22T21/turtleparties/projects/1)
 
 * Part 3 - Mar 14th (12%)
 
