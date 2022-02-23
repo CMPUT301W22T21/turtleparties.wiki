@@ -1,7 +1,8 @@
 
 ***
 # CRC Representation
-![updated CRC drawio (1)](https://user-images.githubusercontent.com/50062898/155239660-8a5e8604-13b4-427b-aa9c-c875f290195f.png)
+![updated CRC drawio (2)](https://user-images.githubusercontent.com/50062898/155244651-e25faab3-dc29-429a-810d-bdf9955068ce.png)
+
 
 
 ![CRC-PNG](https://github.com/CMPUT301W22T21/turtleparties/blob/main/doc/CRC-Final.png)
