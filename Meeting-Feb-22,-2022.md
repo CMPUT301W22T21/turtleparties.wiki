@@ -13,6 +13,7 @@
 
 - Decided on how to split up tasks for project part 3
 
-UI - Shane, Seojin, Hassaan
-Database implementation - Muhmammad
-Model Implementation - Georgin, Samuel
+#### Tasks
+- User Interface: Shane, Seojin, Hassaan
+- Database implementation: Muhammad
+- Model Implementation: Georgin, Samuel
