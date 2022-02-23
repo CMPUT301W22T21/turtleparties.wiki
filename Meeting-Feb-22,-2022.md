@@ -1,5 +1,5 @@
 # Meeting Notes
-## Feb 22nd 2022 (~)
+## Feb 22nd 2022 (~40min)
 
 ### Attendance
 - [x] Georgin
@@ -13,7 +13,7 @@
 
 - Decided on how to split up tasks for project part 3
 
-#### Tasks
+### Tasks
 - User Interface: Shane, Seojin, Hassaan
 - Database implementation: Muhammad
 - Model Implementation: Georgin, Samuel
