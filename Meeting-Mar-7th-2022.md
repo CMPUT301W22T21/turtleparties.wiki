@@ -11,4 +11,4 @@
 
 ### Notes
 
-- Finished UML diagram
+- Finished UML class diagram
