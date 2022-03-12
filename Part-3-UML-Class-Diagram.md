@@ -1,3 +1,7 @@
 # Project Part 3 Object-Oriented Design
 Object-Oriented Design:
 Document your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. The diagram(s) will likely evolve.
+
+UML Class Diagram:
+![UML-Class_Diagram drawio (2)](https://user-images.githubusercontent.com/50062898/158002093-fc676ffd-6358-401c-b4b4-b01d5f556390.png)
+
