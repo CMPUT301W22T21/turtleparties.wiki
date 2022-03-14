@@ -1,17 +1,17 @@
 
 ***
 
-# Updated CRC Representation
+# Latest CRC Representation (V3)
 ![CRC Updated](https://user-images.githubusercontent.com/77520861/158264324-6eabaa5d-c061-4c91-b0bc-4b536f251511.png)
 
 
 
 
-# OLD CRC Representation
+# CRC V2
 ![updated CRC drawio (3)](https://user-images.githubusercontent.com/50062898/155245038-ff74a3a7-2030-4fb6-8ba2-ea0a31412be6.png)
 
 
-
+# CRC V1
 ![CRC-PNG](https://github.com/CMPUT301W22T21/turtleparties/blob/main/doc/CRC-Final.png)
 
 Class: Owner  
