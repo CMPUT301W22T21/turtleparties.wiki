@@ -16,6 +16,13 @@
   * [2022-02-08](https://github.com/CMPUT301W22T21/turtleparties/wiki/Meeting-Notes-2022-02-08)
   * [2022-02-10](https://github.com/CMPUT301W22T21/turtleparties/wiki/Meeting-Feb-10,-2022)
   * [2022-02-11](https://github.com/CMPUT301W22T21/turtleparties/wiki/Meeting-Feb-11,-2022)
+  * [2022-02-22](https://github.com/CMPUT301W22T21/turtleparties/wiki/Meeting-Feb-22,-2022)
+  * [2022-03-04](https://github.com/CMPUT301W22T21/turtleparties/wiki/Meeting-Mar-4,-2022)
+  * [2022-03-07](https://github.com/CMPUT301W22T21/turtleparties/wiki/Meeting-Mar-7th-2022)
+  * [2022-03-11](https://github.com/CMPUT301W22T21/turtleparties/wiki/Meeting-Mar-11th-2022)
+
+
+  
 
 
 
@@ -33,6 +40,7 @@
   * [Project Backlog](https://github.com/CMPUT301W22T21/turtleparties/projects/1)
 
 * Part 3 - Mar 14th (12%)
+  * [UML Diagram](https://github.com/CMPUT301W22T21/turtleparties/wiki/Part-3-UML-Class-Diagram)
 
 
 * Part 4 - Apr 4th (20%)
