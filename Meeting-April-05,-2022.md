@@ -1,5 +1,5 @@
 # Meeting Notes
-## April 05, 2022 (~45 min)
+## April 05, 2022 (~1.5 hours)
 ### Attendants
 - [x] Georgin
 - [x] Hassaan
