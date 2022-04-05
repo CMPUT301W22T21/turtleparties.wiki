@@ -8,4 +8,4 @@
 - [x] Seojin
 - [x] Shane
 
-Rehearsed our project over zoom, ironed out the timing. Practiced some possible Q&A questions.
+Rehearsed our project over zoom. Practiced some possible Q&A questions.
